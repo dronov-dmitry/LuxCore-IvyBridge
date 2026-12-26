@@ -46,10 +46,9 @@ for building (`vcvarsall.bat`).
 #### Quick build
 
 ```
-git clone https://github.com/LuxCoreRender/LuxCore.git
+git clone https://github.com/dronov-dmitry/LuxCore-IvyBridge.git
 
-cd LuxCore
-git checkout for_v2.10
+cd LuxCore-IvyBridge
 
 make deps
 make
@@ -86,7 +85,9 @@ regular assets (`luxcore-deps-ubuntu-latest.zip`,
 `LuxCore-Samples-Linux-X64.zip`) remain `x86-64-v3` and unchanged.
 
 Portable is supported on Linux x86_64 only; requesting it on other platforms
-is an error. Because portable builds do not use AVX2/FMA/BMI instructions,
+is an error. This IvyBridge fork defaults its release workflows to `portable`
+and pins `dronov-dmitry/LuxCoreDeps-IvyBridge` v2.4.0, which publishes
+`luxcore-deps-ubuntu-latest-portable.zip`. Because portable builds do not use AVX2/FMA/BMI instructions,
 they are slower on modern CPUs; this is an intentional trade-off for
 compatibility. Do not mix variants in the same `out/` directory: `make deps`
 refuses to reuse an `out/` prepared for another variant, run `make clear`

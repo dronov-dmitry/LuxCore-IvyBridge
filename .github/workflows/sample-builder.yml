@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       cpu-variant:
-        description: 'CPU instruction set variant: v3 (default) or portable (Linux X64, x86-64-v2)'
+        description: 'CPU instruction set variant: portable (default, Linux X64, x86-64-v2) or v3'
         required: false
-        default: 'v3'
+        default: 'portable'
         type: choice
         options:
           - v3
@@ -19,9 +19,9 @@ on:
   workflow_call:
     inputs:
       cpu-variant:
-        description: 'CPU instruction set variant: v3 (default) or portable (Linux X64, x86-64-v2)'
+        description: 'CPU instruction set variant: portable (default, Linux X64, x86-64-v2) or v3'
         required: false
-        default: 'v3'
+        default: 'portable'
         type: string
       repository:
         description: 'Repository to check out'
